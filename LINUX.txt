@@ -1,0 +1,51 @@
+Your task is to use for loops to display only odd natural numbers from 1 to 99 .
+
+#!/bin/bash
+for ((i=1; i<=100; i++))
+do
+if ((i%2 != 0)); then
+echo "$i"
+fi
+done
+
+print natural numbers 1 to 50
+#!/bin/bash
+for ((i=1; i<=100; i++))
+do
+echo "$i"
+done
+
+
+Given two integers,  and , find their sum, difference, product, and quotient.
+#!/bin/bash
+read num1
+read num2
+
+a=$((num1 + num2))
+b=$((num1 - num2)x)
+c=$((num1 * num2))
+d=$((num1 / num2))
+
+echo "$a"
+echo "$b"
+echo "$c"
+echo "$d"
+
+
+
+Exactly one of the following lines:
+- X is less than Y
+- X is greater than Y
+- X is equal to Y 
+
+#!/bin/bash
+read X
+read Y
+if [ $X -lt $Y ]; then
+echo "X is less than Y "
+elif [ $X -gt $Y ]; then
+echo "X is greater than Y "
+else
+echo "X is equal to Y "
+
+fi
